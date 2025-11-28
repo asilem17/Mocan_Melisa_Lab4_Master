@@ -5,6 +5,7 @@ using System;
 using System.Linq;
 using System.IO;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 namespace Mocan_Melisa_Lab4_Master
 {
     public partial class PricePredictionModel
@@ -25,6 +26,7 @@ namespace Mocan_Melisa_Lab4_Master
 
             [LoadColumn(2)]
             [ColumnName(@"passenger_count")]
+            [Range(1, 6, ErrorMessage = "Numărul de pasageri trebuie să fie între 1 și 6.")]
             public float Passenger_count { get; set; }
 
             [LoadColumn(3)]
@@ -32,6 +34,7 @@ namespace Mocan_Melisa_Lab4_Master
             public float Trip_time_in_secs { get; set; }
 
             [LoadColumn(4)]
+            [Range(0.1, 1000, ErrorMessage = "Distanța trebuie să fie pozitivă.")]
             [ColumnName(@"trip_distance")]
             public float Trip_distance { get; set; }
 

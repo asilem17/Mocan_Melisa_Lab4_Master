@@ -1,4 +1,10 @@
+using Microsoft.EntityFrameworkCore;
+using Mocan_Melisa_Lab4_Master.Data;
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(
+ builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
