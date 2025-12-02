@@ -3,12 +3,42 @@
 <table class="table table-striped">
  <thead>
  <tr>
- <th>Data</th>
+ <th>Data
+                <a asp-action="History"
+                   asp-route-paymentType="@ViewBag.CurrentPaymentType"
+                   asp-route-minPrice="@ViewBag.CurrentMinPrice"
+                   asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
+                   asp-route-minDate="@ViewBag.CurrentMinDate"
+                   asp-route-maxDate="@ViewBag.CurrentMaxDate"
+                   asp-route-sortOrder="price_asc">↑</a>
+                <a asp-action="History"
+                   asp-route-paymentType="@ViewBag.CurrentPaymentType"
+                   asp-route-minPrice="@ViewBag.CurrentMinPrice"
+                   asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
+                   asp-route-minDate="@ViewBag.CurrentMinDate"
+                   asp-route-maxDate="@ViewBag.CurrentMaxDate"
+                   asp-route-sortOrder="price_desc">↓</a>
+ </th>
  <th>Pasageri</th>
  <th>Distanță</th>
  <th>Timp (sec)</th>
  <th>Tip plată</th>
- <th>Preț prezis</th>
+ <th>Preț prezis
+                <a asp-action="History"
+                   asp-route-paymentType="@ViewBag.CurrentPaymentType"
+                   asp-route-minPrice="@ViewBag.CurrentMinPrice"
+                   asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
+                   asp-route-minDate="@ViewBag.CurrentMinDate"
+                   asp-route-maxDate="@ViewBag.CurrentMaxDate"
+                   asp-route-sortOrder="price_asc">↑</a>
+                <a asp-action="History"
+                   asp-route-paymentType="@ViewBag.CurrentPaymentType"
+                   asp-route-minPrice="@ViewBag.CurrentMinPrice"
+                   asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
+                   asp-route-minDate="@ViewBag.CurrentMinDate"
+                   asp-route-maxDate="@ViewBag.CurrentMaxDate"
+                   asp-route-sortOrder="price_desc">↓</a>
+ </th>
  </tr>
  </thead>
  <tbody>
@@ -17,40 +47,13 @@
  {
  <tr>
  <td>@item.CreatedAt
-                    <a asp-action="History"
-                       asp-route-paymentType="@ViewBag.CurrentPaymentType"
-                       asp-route-minPrice="@ViewBag.CurrentMinPrice"
-                       asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
-                       asp-route-minDate="@ViewBag.CurrentMinDate"
-                       asp-route-maxDate="@ViewBag.CurrentMaxDate"
-                       asp-route-sortOrder="price_asc">↑</a>
-                    <a asp-action="History"
-                       asp-route-paymentType="@ViewBag.CurrentPaymentType"
-                       asp-route-minPrice="@ViewBag.CurrentMinPrice"
-                       asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
-                       asp-route-minDate="@ViewBag.CurrentMinDate"
-                       asp-route-maxDate="@ViewBag.CurrentMaxDate"
-                       asp-route-sortOrder="price_desc">↓</a>
  </td>
  <td>@item.PassengerCount</td>
  <td>@item.TripDistance</td>
  <td>@item.TripTimeInSecs</td>
  <td>@item.PaymentType</td>
  <td>@item.PredictedPrice
-                    <a asp-action="History"
-                       asp-route-paymentType="@ViewBag.CurrentPaymentType"
-                       asp-route-minPrice="@ViewBag.CurrentMinPrice"
-                       asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
-                       asp-route-minDate="@ViewBag.CurrentMinDate"
-                       asp-route-maxDate="@ViewBag.CurrentMaxDate"
-                       asp-route-sortOrder="price_asc">↑</a>
-                    <a asp-action="History"
-                       asp-route-paymentType="@ViewBag.CurrentPaymentType"
-                       asp-route-minPrice="@ViewBag.CurrentMinPrice"
-                       asp-route-maxPrice="@ViewBag.CurrentMaxPrice"
-                       asp-route-minDate="@ViewBag.CurrentMinDate"
-                       asp-route-maxDate="@ViewBag.CurrentMaxDate"
-                       asp-route-sortOrder="price_desc">↓</a>
+                    
  </td>
  </tr>
  }
